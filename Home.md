@@ -20,6 +20,8 @@ TODO
 
 1) PaperTrendWeb
 - UI 작업
+    - loading bar
+    - filter
 - 시각화 (ref: http://cs.stanford.edu/people/karpathy/cvpr2015papers/, http://jponttuset.github.io/deep-learning-scraping/)
 - DB 연동
 
